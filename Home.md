@@ -22,7 +22,8 @@ Goはオープンソースのプログラミング言語で、簡潔で、信頼
 * [Documentation](https://golang.org/doc/)
 * [Go's Declaration Syntax](https://blog.golang.org/gos-declaration-syntax)
 
-1. A Tour of Go
+### A Tour of Go
+#### 基礎
 * 最初の文字が大文字で始まる名前は、外部のパッケージから参照できるエクスポートされた名前です。(例：math.Pi)
 * 小文字ではじまる名前は、エクスポートされていない名前です。(例：math.pi)
 * 関数：func add(x int, y int) int { return x + y }

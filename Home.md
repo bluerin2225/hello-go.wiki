@@ -16,6 +16,10 @@ Goはオープンソースのプログラミング言語で、簡潔で、信頼
 		1. "src"はGoのソースファイルを格納する。
 		1. "pkg"はパッケージのオブジェクトを格納する。
 		1. "bin"は実行可能なコマンドを格納する。
+1. 以下の資料で勉強する。
+* [A Tour of Go](https://tour.golang.org/welcome/1)
+* [Effective Go](https://golang.org/doc/effective_go.html)
+* [Documentation](https://golang.org/doc/)
 
 # 参考
 * [The Go Programming Language](https://golang.org/)  

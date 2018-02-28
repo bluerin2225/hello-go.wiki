@@ -1417,6 +1417,9 @@ func main() {
 * [Go Blog](https://blog.golang.org/) には、Goに関する素晴らしい記事の多くのアーカイブがあります。
 * もちろん、 [golang.org](https://golang.org/) も見てください。
 
+# 試してみたもの
+* [Writing Web Applications](https://golang.org/doc/articles/wiki/)
+
 # 参考
 * [The Go Programming Language](https://golang.org/)  
 * [Go (プログラミング言語)](https://ja.wikipedia.org/wiki/Go_(%E3%83%97%E3%83%AD%E3%82%B0%E3%83%A9%E3%83%9F%E3%83%B3%E3%82%B0%E8%A8%80%E8%AA%9E))
